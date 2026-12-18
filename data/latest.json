@@ -1,20 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T01:42:41.077Z",
+  "updatedAt": "2026-12-18T08:55:27.961Z",
   "updatedDateTaipei": "2026-12-18",
   "taiex": {
     "latest": {
-      "date": "115/12/17",
-      "close": 38267.23,
-      "change": 1400.71,
-      "amountYi": 7649,
-      "changePct": 3.8
+      "date": "115/12/18",
+      "close": 38437.38,
+      "change": 170.15,
+      "amountYi": 10436,
+      "changePct": 0.44
     },
-    "prevClose": 36866.52,
+    "prevClose": 38267.23,
     "source": "TWSE FMTQIK"
   },
   "putCall": {
     "latest": {
+      "date": "2026/12/18",
+      "putOI": 30645,
+      "callOI": 80626,
+      "rawPct": 38.01,
+      "officialOIRatioPct": 38.01,
+      "macroMicro": -61.99,
+      "putVolume": 406742,
+      "callVolume": 456156,
+      "volumeRatioPct": 89.17
+    },
+    "prev": {
       "date": "2026/12/17",
       "putOI": 57043,
       "callOI": 100308,
@@ -25,54 +36,43 @@
       "callVolume": 152982,
       "volumeRatioPct": 100.21
     },
-    "prev": {
-      "date": "2026/12/16",
-      "putOI": 23937,
-      "callOI": 71116,
-      "rawPct": 33.66,
-      "officialOIRatioPct": 33.66,
-      "macroMicro": -66.34,
-      "putVolume": 406585,
-      "callVolume": 436346,
-      "volumeRatioPct": 93.18
-    },
     "source": "TAIFEX pcRatio"
   },
   "global": {
     "usVix": {
       "name": "美國 VIX",
-      "close": 20.38,
-      "changePct": -14.26
+      "close": 21.03,
+      "changePct": 3.19
     },
     "gold": {
       "name": "黃金",
-      "close": 3724.5,
-      "changePct": 2.36
+      "close": 3685.8,
+      "changePct": -1.31
     },
     "oil": {
       "name": "原油",
-      "close": 80.44,
-      "changePct": 2.68
+      "close": 80.3,
+      "changePct": -1.48
     },
     "copper": {
       "name": "銅",
-      "close": 5.471,
-      "changePct": 4.76
+      "close": 5.4535,
+      "changePct": 0.78
     },
     "btc": {
       "name": "比特幣",
-      "close": 45347.1484,
-      "changePct": 3.09
+      "close": 44730.6484,
+      "changePct": -0.09
     },
     "dxy": {
       "name": "美元指數",
-      "close": 105.956,
-      "changePct": -0.62
+      "close": 106.086,
+      "changePct": 0.03
     },
     "twd": {
       "name": "新台幣",
-      "close": 33.073,
-      "changePct": 0.02
+      "close": 33.13,
+      "changePct": 0.19
     }
   },
   "filings": {
