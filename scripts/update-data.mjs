@@ -25,7 +25,7 @@ async function fetchPutCall(){
     .sort((a,b)=>String(a.date).localeCompare(String(b.date)));
   return{latest:rows[rows.length-1],prev:rows.length>1?rows[rows.length-2]:null,source:'TAIFEX pcRatio'};
 }
-const GLOBAL=[['usVix','美國 VIX','%5EVIX'],['gold','黃金','GC%3DF'],['oil','原油','CL%3DF'],['copper','銅','HG%3DF'],['btc','比特幣','BTC-USD'],['dxy','美元指數','DX-Y.NYB'],['twd','新台幣','TWD%3DX'],['us2y','美債2年期殖利率','%5EIRX']];
+const GLOBAL=[['usVix','美國 VIX','%5EVIX'],['gold','黃金','GC%3DF'],['oil','原油','CL%3DF'],['copper','銅','HG%3DF'],['btc','比特幣','BTC-USD'],['dxy','美元指數','DX-Y.NYB'],['twd','新台幣','TWD%3DX']];
 async function fetchGlobal(){
   const out={};
   for(const[key,name,sym]of GLOBAL){
