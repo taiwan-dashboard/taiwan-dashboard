@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T01:29:59.033Z",
+  "updatedAt": "2026-12-18T01:42:41.077Z",
   "updatedDateTaipei": "2026-12-18",
   "taiex": {
     "latest": {
@@ -46,38 +46,33 @@
     },
     "gold": {
       "name": "黃金",
-      "close": 3717,
-      "changePct": 2.15
+      "close": 3724.5,
+      "changePct": 2.36
     },
     "oil": {
       "name": "原油",
-      "close": 80.39,
-      "changePct": 2.62
+      "close": 80.44,
+      "changePct": 2.68
     },
     "copper": {
       "name": "銅",
-      "close": 5.4685,
-      "changePct": 4.71
+      "close": 5.471,
+      "changePct": 4.76
     },
     "btc": {
       "name": "比特幣",
-      "close": 45280.3711,
-      "changePct": 2.94
+      "close": 45347.1484,
+      "changePct": 3.09
     },
     "dxy": {
       "name": "美元指數",
-      "close": 105.96,
+      "close": 105.956,
       "changePct": -0.62
     },
     "twd": {
       "name": "新台幣",
-      "close": 33.057,
-      "changePct": -0.03
-    },
-    "us2y": {
-      "name": "美債2年期殖利率",
-      "close": 4.28,
-      "changePct": 0.12
+      "close": 33.073,
+      "changePct": 0.02
     }
   },
   "filings": {
