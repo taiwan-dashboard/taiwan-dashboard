@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:53:48.631Z",
+  "updatedAt": "2026-12-25T14:16:02.329Z",
   "updatedDateTaipei": "2026-12-25",
   "errors": {
     "putCall": "HTTP 403"
@@ -64,8 +64,8 @@
     },
     "btc": {
       "name": "比特幣",
-      "close": 49978.1211,
-      "changePct": 1.61
+      "close": 49791.9297,
+      "changePct": 1.23
     },
     "dxy": {
       "name": "美元指數",
@@ -74,8 +74,8 @@
     },
     "twd": {
       "name": "新台幣",
-      "close": 32.984,
-      "changePct": -0.21
+      "close": 32.989,
+      "changePct": -0.2
     }
   },
   "filings": {
