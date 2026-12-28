@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T09:02:25.910Z",
+  "updatedAt": "2026-12-28T14:26:46.294Z",
   "updatedDateTaipei": "2026-12-28",
   "taiex": {
     "latest": {
       "date": "115/12/28",
       "close": 37870.34,
       "change": -169.68,
-      "amountYi": 5406,
+      "amountYi": 5467,
       "changePct": -0.45
     },
     "prevClose": 38040.02,
@@ -41,38 +41,38 @@
   "global": {
     "usVix": {
       "name": "美國 VIX",
-      "close": 16.97,
-      "changePct": 14.51
+      "close": 16.88,
+      "changePct": 13.9
     },
     "gold": {
       "name": "黃金",
-      "close": 3613.8,
-      "changePct": -0.9
+      "close": 3611.1001,
+      "changePct": -0.98
     },
     "oil": {
       "name": "原油",
-      "close": 81.08,
-      "changePct": 0.19
+      "close": 80.87,
+      "changePct": -0.07
     },
     "copper": {
       "name": "銅",
-      "close": 5.479,
-      "changePct": 0.44
+      "close": 5.4585,
+      "changePct": 0.06
     },
     "btc": {
       "name": "比特幣",
-      "close": 48168.2695,
-      "changePct": -2.17
+      "close": 48397.8398,
+      "changePct": -1.7
     },
     "dxy": {
       "name": "美元指數",
-      "close": 106.432,
-      "changePct": 0.35
+      "close": 106.38,
+      "changePct": 0.3
     },
     "twd": {
       "name": "新台幣",
-      "close": 33.04,
-      "changePct": -0.04
+      "close": 33.049,
+      "changePct": -0.01
     }
   },
   "filings": {
@@ -6421,9 +6421,6 @@
         "market": "listed",
         "reportDate": "1151228"
       }
-    ],
-    "errors": [
-      "otc: terminated"
     ],
     "source": "TWSE/TPEx open data t187ap06"
   }
