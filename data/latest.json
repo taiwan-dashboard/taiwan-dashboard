@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:58:52.478Z",
+  "updatedAt": "2026-12-30T14:24:17.770Z",
   "updatedDateTaipei": "2026-12-30",
   "taiex": {
     "latest": {
       "date": "115/12/30",
       "close": 39075.91,
       "change": 301.47,
-      "amountYi": 4695,
+      "amountYi": 4750,
       "changePct": 0.78
     },
     "prevClose": 38774.44,
@@ -41,38 +41,38 @@
   "global": {
     "usVix": {
       "name": "美國 VIX",
-      "close": 15.8,
-      "changePct": 1.61
+      "close": 15.61,
+      "changePct": 0.39
     },
     "gold": {
       "name": "黃金",
-      "close": 3565.8999,
-      "changePct": 0.05
+      "close": 3556.6001,
+      "changePct": -0.21
     },
     "oil": {
       "name": "原油",
-      "close": 78.06,
-      "changePct": -1.1
+      "close": 77.14,
+      "changePct": -2.27
     },
     "copper": {
       "name": "銅",
-      "close": 5.5005,
-      "changePct": 2.28
+      "close": 5.5505,
+      "changePct": 3.21
     },
     "btc": {
       "name": "比特幣",
-      "close": 48743.3281,
-      "changePct": 1.48
+      "close": 49053.1719,
+      "changePct": 2.12
     },
     "dxy": {
       "name": "美元指數",
-      "close": 106.879,
+      "close": 106.878,
       "changePct": 0.06
     },
     "twd": {
       "name": "新台幣",
-      "close": 33.055,
-      "changePct": -0.02
+      "close": 33.082,
+      "changePct": 0.06
     }
   },
   "filings": {
