@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T08:53:23.718Z",
+  "updatedAt": "2026-12-31T14:22:08.266Z",
   "updatedDateTaipei": "2026-12-31",
   "taiex": {
     "latest": {
       "date": "115/12/31",
       "close": 38835.27,
       "change": -240.64,
-      "amountYi": 5484,
+      "amountYi": 5501,
       "changePct": -0.62
     },
     "prevClose": 39075.91,
@@ -41,8 +41,8 @@
   "global": {
     "usVix": {
       "name": "美國 VIX",
-      "close": 17.78,
-      "changePct": 5.71
+      "close": 17.61,
+      "changePct": 4.7
     },
     "gold": {
       "name": "黃金",
@@ -58,18 +58,18 @@
     },
     "btc": {
       "name": "比特幣",
-      "close": 50996.5195,
-      "changePct": 2.12
+      "close": 50817.4609,
+      "changePct": 1.76
     },
     "dxy": {
       "name": "美元指數",
-      "close": 107.17,
-      "changePct": 0.16
+      "close": 107.082,
+      "changePct": 0.08
     },
     "twd": {
       "name": "新台幣",
-      "close": 33.104,
-      "changePct": 0.3
+      "close": 33.098,
+      "changePct": 0.28
     }
   },
   "filings": {
@@ -6418,9 +6418,6 @@
         "market": "listed",
         "reportDate": "1151231"
       }
-    ],
-    "errors": [
-      "otc: fetch failed"
     ],
     "source": "TWSE/TPEx open data t187ap06"
   }
