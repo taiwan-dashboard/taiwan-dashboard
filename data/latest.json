@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T08:52:08.803Z",
+  "updatedAt": "2027-01-01T14:20:14.585Z",
   "updatedDateTaipei": "2027-01-01",
   "errors": {
     "taiex": "TWSE empty",
@@ -62,8 +62,8 @@
     },
     "btc": {
       "name": "比特幣",
-      "close": 49341.1719,
-      "changePct": 0.04
+      "close": 49322.2305,
+      "changePct": 0
     },
     "dxy": {
       "name": "美元指數",
@@ -6416,6 +6416,9 @@
         "market": "listed",
         "reportDate": "1160101"
       }
+    ],
+    "errors": [
+      "otc: fetch failed"
     ],
     "source": "TWSE/TPEx open data t187ap06"
   }
